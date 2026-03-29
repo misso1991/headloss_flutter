@@ -1,17 +1,67 @@
-# headloss
+Hydraulic Head Loss Calculator – Full Info Note
 
-A new Flutter project.
+Description:
+A Flutter app to calculate head loss in pipes using the Darcy-Weisbach and Hazen-Williams formulas. Designed for engineers and students, with a modern Material 3 UI and cross-platform support (Windows, Android, Web).
 
-## Getting Started
+Features
+Darcy-Weisbach head loss calculation
+Hazen-Williams head loss calculation
+Pipe database: PVC, Steel, PEHD
+Automatic calculation of velocity, Reynolds number, and friction factor
+Modern, professional Flutter Material 3 interface
+Cross-platform: Windows, Android, Web
+Screenshots
+Darcy Screen – shows calculation of head loss using Darcy-Weisbach
+Hazen Screen – shows calculation using Hazen-Williams
 
-This project is a starting point for a Flutter application.
+Store screenshots in assets/screenshots/ if you want them displayed in GitHub README.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Installation & Setup
+Clone repository:
+git clone https://github.com/username/headloss_flutter.git
+Open project folder:
+cd headloss_flutter
+Get Flutter dependencies:
+flutter pub get
+Run the app:
+Windows:
+flutter run -d windows
+Android:
+flutter run -d android
+Usage Instructions
+Select a pipe type (PVC, Steel, PEHD).
+Enter Flow rate (Q), Pipe diameter (D), and Pipe length (L).
+Click Calculate to see Head Loss.
+Switch between Darcy and Hazen using the bottom navigation bar.
+Project Structure
+lib/
+ ├── main.dart                     # Entry point
+ ├── models/pipe.dart              # Pipe data & database
+ ├── services/calculation_service.dart  # All hydraulic formulas
+ ├── screens/
+ │    ├── main_navigation.dart     # Bottom navigation
+ │    ├── darcy_screen.dart        # Darcy-Weisbach UI
+ │    └── hazen_screen.dart        # Hazen-Williams UI
+ └── widgets/input_field.dart      # Reusable input field widget
+GitHub Setup Tips
+Create a .gitignore in the root folder to exclude temporary files:
+# Flutter/Dart
+.dart_tool/
+.buildlog/
+.packages
+.pub-cache/
+.idea/
+.vscode/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.lock
+*.log
+Add a README.md for project documentation.
+Push your project to GitHub and commit regularly:
+git add .
+git commit -m "Initial commit"
+git push -u origin main
+License
+MIT License – free to use, modify, and share.
